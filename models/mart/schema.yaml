@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: mart_monthly_summary
+    description: "สรุปข้อมูล Taxi รายเดือนภาพรวม"
+    columns:
+      - name: month
+        description: "เดือน (unique)"
+        data_tests:
+          - unique
+          - not_null
+
+      - name: total_trips
+        description: "จำนวน trips ทั้งหมด"
+        data_tests:
+          - not_null
+
+  - name: mart_revenue_by_company
+    description: "รายได้รายเดือนแยกตาม company และ payment type"
+    columns:
+      - name: total_revenue
+        description: "รายได้รวม"
+        data_tests:
+          - not_null

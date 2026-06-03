@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw_taxi
+    database: bigquery-public-data
+    schema: chicago_taxi_trips
+    tables:
+      - name: taxi_trips
+        description: "ข้อมูล Chicago Taxi Trips ดิบจาก BigQuery Public Dataset"
